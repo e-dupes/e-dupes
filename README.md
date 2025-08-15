@@ -1,0 +1,62 @@
+### Hi! I'm Edouard, a Sortware Engineering Student @ McGill University. I am a finance entousist with a passion for coding and data analytics.
+
+## Programming languages:
+-  **Advanced**: Python, VBA, Java, OCaml
+-  **Intermediate**: C, SQL, Arm Assembly, HTML
+-  **Familiar**: JS, Ruby, CSS
+
+## Tools:
+-  **Advanced**: Git, Azure DevOps, SpringBoot, PostgreSQL, VSCode, Office Tools
+-  **Intermediate**: Bloomberg, Factset, Linux command line
+-  **Familiar**: Node.js, UML, Umple
+
+## Past Internships:
+### Equity Research / Sales and Trading Intern 
+**Desjardins Capital Markets, Summer 2024**
+- Developed a securities lending app using Excel and VBA, reducing manual checks, improving efficiency
+- Assisted analysts by conducting research and writing concise reports with financial models using Factset
+and Bloomberg Excel add-ins to predict stock prices, contributing to investor decision-making
+
+### Warehouse Technology Intern
+**LIDD Supply Chain Consultants, Summer 2025**
+- Assisting clients with Enterprise Resource Planning (ERP) system migrations using Microsoft Business
+Central to improve overall operation efficiency by 30% and to reduce financial closing time by 50%
+- Structuring client project backlogs and documenting business requirements with Azure DevOps and Visio
+
+## Future Internship
+### Incoming Sales and Trading Analyst Intern, Derivatives Group
+**Scotiabank Fall 2025**
+
+## School Projects
+### ECSE 211: Design Principles and Methods
+Designed and built a prototype robot for a client challenge to autonomously collect and dispose of dog waste in a simulated public park environment. The robot was tasked with:
+- Navigating a 122 cm × 122 cm map while avoiding water areas and static obstacles (representing people and park furniture).
+- Locating and collecting at least six “dog poo” cubes before depositing them into one of two designated trash cans.
+- Completing its run and returning to the starting position within a 3-minute time limit.
+- Handling environmental constraints such as unknown waste locations and fixed obstacle positions without collisions.
+
+The project demonstrated skills in autonomous navigation, obstacle avoidance, payload handling, and timed task completion under realistic constraints.
+
+### ECSE 223: Model Based Programming
+**Fall 2024**
+[ECSE223 CoolSupplies – Team N (Group Project, ECSE223)](https://github.com/F2024-ECSE223/ecse223-group-project-p13) – Repository for our group project in ECSE-223; includes code, documentation, and project overview.
+
+### ECSE 321: Introduction to Software Engineering
+**Winter 2025**
+- Built a full-stack board game community web app using Java (Spring Boot), PostgreSQL (JPA), and Vue.js
+- Implemented user accounts, game borrowing system, and event management (public & private)
+- Collaborated in an agile team of 8, handling requirements gathering, design, implementation, and validation
+
+## Personal Projects
+### Tkinter Touchscreen Application – Senior Project at Loomis Chaffee
+Developed an interactive touchscreen application using Python's Tkinter library, designed to run on a Raspberry Pi with a touchscreen display. The application serves as an educational tool, allowing users to explore and learn about the Physical and Health Education (PHI) facilities at Loomis Chaffee.
+
+ [View the project on GitHub](https://github.com/e-dupes/Tkinter_Touchscreen_Application)
+
+ ### **Work in progress** Blackjack Java Application
+- Developing a Java-based Blackjack simulator that tracks player and dealer hands, implements game rules, and deals cards.
+- Integrating probability-based strategy guidance and card counting tools to help users make informed decisions.
+- Building an interactive interface for gameplay, focusing on usability and real-time feedback.
+- Demonstrating ongoing work in object-oriented programming, game logic design, and data structure management.
+
+Once this project is completed, the repo will be made public.
