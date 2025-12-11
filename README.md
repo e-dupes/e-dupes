@@ -1,4 +1,4 @@
-### Hi! I'm Edouard, a Sortware Engineering Student @ McGill University. I am a finance entousist with a passion for coding and data analytics.
+### Hi! I'm Edouard, a Software Engineering Student @ McGill University. I am a finance entousist with a passion for coding and data analytics.
 
 ## Programming languages:
 -  **Advanced**: Python, VBA, Java, OCaml
@@ -11,11 +11,11 @@
 -  **Familiar**: Node.js, UML, Umple
 
 ## Past Internships:
-### Equity Research / Sales and Trading Intern 
-**Desjardins Capital Markets, Summer 2024**
-- Developed a securities lending app using Excel and VBA, reducing manual checks, improving efficiency
-- Assisted analysts by conducting research and writing concise reports with financial models using Factset
-and Bloomberg Excel add-ins to predict stock prices, contributing to investor decision-making
+
+### FX Sales and Interest Rate Solutions Intern
+**Scotiabank Global Banking and Markets, Fall 2025**
+- Pricing exotic Interest Rate Swaps and FX derivatives for commercial, corporate and institutional clients using Bloomberg analytics, and developing client pitch presentations based on pricing insights
+- Executing FX swaps for client wires, expired options, and TARFs, ensuring seamless trade settlement
 
 ### Warehouse Technology Intern
 **LIDD Supply Chain Consultants, Summer 2025**
@@ -23,9 +23,14 @@ and Bloomberg Excel add-ins to predict stock prices, contributing to investor de
 Central to improve overall operation efficiency by 30% and to reduce financial closing time by 50%
 - Structuring client project backlogs and documenting business requirements with Azure DevOps and Visio
 
+### Equity Research / Sales and Trading Intern 
+**Desjardins Capital Markets, Summer 2024**
+- Developed a securities lending app using Excel and VBA, reducing manual checks, improving efficiency
+- Assisted analysts by conducting research and writing concise reports with financial models using Factset
+and Bloomberg Excel add-ins to predict stock prices, contributing to investor decision-making
+
 ## Future Internship
-### Incoming Sales and Trading Analyst Intern, Derivatives Group
-**Scotiabank Fall 2025**
+### Still looking for Summer 2026!
 
 ## School Projects
 ### ECSE 211: Design Principles and Methods
