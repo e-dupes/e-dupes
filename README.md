@@ -59,6 +59,12 @@ The project demonstrated skills in autonomous navigation, obstacle avoidance, pa
 - Implemented user accounts, game borrowing system, and event management (public & private)
 - Collaborated in an agile team of 8, handling requirements gathering, design, implementation, and validation
 
+### ECSE 428: Software Engineering Practice
+Designed the Unite chat bot with a team of 10 people:
+- The Unite chat bot is a AI chat bot which was designed specifically for members of a union to have fast an reliable answers to questions they have, instead of wasting time on the phone or scrolling through thousands of pages of legal documents.
+- The chatbot provided specific quotes in legislation for every answer it gave.
+- The project was designed as two 3 week sprints, where I played the role of scrum master for the second sprint.
+
 ## Personal Projects
 ### Tkinter Touchscreen Application – Senior Project at Loomis Chaffee
 Developed an interactive touchscreen application using Python's Tkinter library, designed to run on a Raspberry Pi with a touchscreen display. The application serves as an educational tool, allowing users to explore and learn about the Physical and Health Education (PHI) facilities at Loomis Chaffee.
