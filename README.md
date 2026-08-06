@@ -6,11 +6,18 @@
 -  **Familiar**: JS, Ruby, CSS
 
 ## Tools:
--  **Advanced**: Git, Azure DevOps, SpringBoot, PostgreSQL, VSCode, Office Tools
--  **Intermediate**: Bloomberg, Factset, Linux command line
+-  **Advanced**: Bloomberg, Git, Azure DevOps, PostgreSQL, VSCode, Office Tools
+-  **Intermediate**: Factset, Linux command line
 -  **Familiar**: Node.js, UML, Umple
 
 ## Past Internships:
+
+### Equity Sales Intern
+**TD Securities, Summer 2026**
+- Supported TD’s joint lead bookrunner role on Apotex’s landmark IPO, participating in management
+meetings with institutional clients and assisting the desk in gathering investor feedback during bookbuilding 
+- Partnered with TD Cowen research analysts and corporate management teams, including GEV, XYZ, and
+LUV CFOs, to help market equity stories to investors through roadshows, meetings, and client follow-ups
 
 ### FX Sales and Interest Rate Solutions Intern
 **Scotiabank Global Banking and Markets, Fall 2025**
@@ -30,7 +37,7 @@ Central to improve overall operation efficiency by 30% and to reduce financial c
 and Bloomberg Excel add-ins to predict stock prices, contributing to investor decision-making
 
 ## Future Internship
-### Still looking for Summer 2026!
+### Not anymore! Looking for a full time job starting summer 2027!
 
 ## School Projects
 ### ECSE 211: Design Principles and Methods
@@ -65,3 +72,7 @@ Developed an interactive touchscreen application using Python's Tkinter library,
 - Demonstrating ongoing work in object-oriented programming, game logic design, and data structure management.
 
 Once this project is completed, the repo will be made public.
+
+## Certifications
+### CFA Level 1 Candidate
+- I am currently enrolled to pass the CFA Level 1 exam in August 2026, the first out of three that would grant me the CFA title.
